@@ -1,0 +1,1411 @@
+2025-10-22 12:00:20,044 | INFO | data_fetcher | Initialised data fetcher for binance
+2025-10-22 12:00:20,051 | INFO | storage | SQLite storage ready at data\trades.db
+2025-10-22 12:00:20,051 | INFO | CryptoSignalAgent | Starting loop with 5m interval and 300 second cycle
+2025-10-22 12:00:20,051 | INFO | CryptoSignalAgent | Processing BTC/USDT (5m)
+2025-10-22 12:00:25,723 | INFO | CryptoSignalAgent | Decision => BTC/USDT | action=sell | price=107683.98 | RSI=35.41 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:00:25,723 | INFO | notifier | Signal => BTC/USDT | action=SELL | price=107683.98 | RSI=35.41 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:00:25,736 | INFO | CryptoSignalAgent | Processing ETH/USDT (5m)
+2025-10-22 12:00:26,288 | INFO | CryptoSignalAgent | Decision => ETH/USDT | action=sell | price=3824.78 | RSI=37.89 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:00:26,288 | INFO | notifier | Signal => ETH/USDT | action=SELL | price=3824.78 | RSI=37.89 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:00:26,308 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 12:04:41,121 | INFO | CryptoSignalAgent | Shutdown requested by user
+2025-10-22 12:09:26,146 | INFO | data_fetcher | Initialised data fetcher for binance
+2025-10-22 12:09:26,146 | INFO | storage | SQLite storage ready at data\trades.db
+2025-10-22 12:09:26,150 | INFO | CryptoSignalAgent | Starting loop with 5m interval and 300 second cycle
+2025-10-22 12:09:26,150 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 12:09:30,721 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=183.00 | RSI=34.65 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:09:30,721 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=183.00 | RSI=34.65 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:09:30,745 | INFO | CryptoSignalAgent | Processing ETH/USDT (5m)
+2025-10-22 12:09:31,305 | INFO | CryptoSignalAgent | Decision => ETH/USDT | action=buy | price=3789.91 | RSI=24.15 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:09:31,306 | INFO | notifier | Signal => ETH/USDT | action=BUY | price=3789.91 | RSI=24.15 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:09:31,317 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 12:14:31,318 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 12:14:32,220 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=184.79 | RSI=59.92 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:14:32,220 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=184.79 | RSI=59.92 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:14:32,237 | INFO | CryptoSignalAgent | Processing ETH/USDT (5m)
+2025-10-22 12:14:32,792 | INFO | CryptoSignalAgent | Decision => ETH/USDT | action=sell | price=3823.39 | RSI=45.48 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:14:32,796 | INFO | notifier | Signal => ETH/USDT | action=SELL | price=3823.39 | RSI=45.48 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:14:32,808 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 12:14:39,037 | INFO | CryptoSignalAgent | Shutdown requested by user
+2025-10-22 12:16:35,978 | INFO | data_fetcher | Initialised data fetcher for binance
+2025-10-22 12:16:35,980 | INFO | storage | SQLite storage ready at data\trades.db
+2025-10-22 12:16:35,980 | INFO | CryptoSignalAgent | Starting loop with 5m interval and 300 second cycle
+2025-10-22 12:16:35,980 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 12:16:39,683 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=184.72 | RSI=58.20 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:16:39,683 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=184.72 | RSI=58.20 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:16:39,691 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 12:20:06,021 | INFO | data_fetcher | Initialised data fetcher for binance
+2025-10-22 12:20:06,024 | INFO | storage | SQLite storage ready at data\trades.db
+2025-10-22 12:20:06,025 | INFO | CryptoSignalAgent | Starting loop with 5m interval and 300 second cycle
+2025-10-22 12:20:06,025 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 12:20:10,078 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=185.51 | RSI=65.32 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:20:10,081 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=185.51 | RSI=65.32 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:20:10,086 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 12:25:10,087 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 12:25:11,421 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=185.12 | RSI=60.29 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:25:11,421 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=185.12 | RSI=60.29 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:25:11,449 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 12:30:11,450 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 12:30:12,323 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=184.94 | RSI=58.40 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:30:12,326 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=184.94 | RSI=58.40 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:30:12,330 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 12:35:12,320 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 12:35:13,229 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=185.17 | RSI=59.81 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:35:13,230 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=185.17 | RSI=59.81 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:35:13,238 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 12:40:13,194 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 12:40:14,047 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=185.58 | RSI=62.09 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:40:14,047 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=185.58 | RSI=62.09 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:40:14,060 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 12:45:14,060 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 12:45:15,019 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=185.17 | RSI=56.99 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:45:15,019 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=185.17 | RSI=56.99 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 12:45:15,025 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 14:10:08,151 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 14:10:09,131 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=185.32 | RSI=49.45 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:10:09,131 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=185.32 | RSI=49.45 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:10:09,131 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 14:15:09,186 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 14:15:10,095 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=186.03 | RSI=56.19 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:15:10,095 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=186.03 | RSI=56.19 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:15:10,109 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 14:20:10,870 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 14:20:11,731 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=186.01 | RSI=55.91 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:20:11,731 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=186.01 | RSI=55.91 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:20:11,737 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 14:25:11,738 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 14:25:12,607 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=185.94 | RSI=54.99 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:25:12,607 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=185.94 | RSI=54.99 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:25:12,618 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 14:30:12,620 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 14:30:13,508 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=185.49 | RSI=50.06 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:30:13,508 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=185.49 | RSI=50.06 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:30:13,521 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 14:35:13,523 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 14:35:14,383 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=184.24 | RSI=39.04 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:35:14,383 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=184.24 | RSI=39.04 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:35:14,397 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 14:40:14,398 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 14:40:15,292 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=185.96 | RSI=53.86 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:40:15,292 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=185.96 | RSI=53.86 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:40:15,298 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 14:45:15,299 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 14:45:16,186 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=185.37 | RSI=49.16 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:45:16,186 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=185.37 | RSI=49.16 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:45:16,200 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 14:50:16,202 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 14:50:17,093 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=184.63 | RSI=44.02 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:50:17,094 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=184.63 | RSI=44.02 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:50:17,107 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 14:55:17,110 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 14:55:17,997 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=185.45 | RSI=50.06 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:55:17,997 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=185.45 | RSI=50.06 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 14:55:18,010 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 15:00:18,012 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 15:00:18,911 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=186.17 | RSI=54.33 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:00:18,911 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=186.17 | RSI=54.33 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:00:18,916 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 15:05:18,917 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 15:05:19,787 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=185.05 | RSI=47.13 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:05:19,787 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=185.05 | RSI=47.13 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:05:19,802 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 15:10:19,794 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 15:10:20,668 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=184.99 | RSI=46.82 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:10:20,668 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=184.99 | RSI=46.82 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:10:20,681 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 15:15:20,624 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 15:15:21,544 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=185.15 | RSI=47.88 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:15:21,544 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=185.15 | RSI=47.88 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:15:21,556 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 15:20:21,558 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 15:20:22,473 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=184.77 | RSI=45.45 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:20:22,478 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=184.77 | RSI=45.45 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:20:22,478 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 15:25:22,482 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 15:25:23,410 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=183.16 | RSI=36.66 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:25:23,410 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=183.16 | RSI=36.66 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:25:23,415 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 15:30:23,416 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 15:30:24,308 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=182.63 | RSI=34.46 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:30:24,308 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=182.63 | RSI=34.46 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:30:24,320 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 15:35:24,320 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 15:35:25,213 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=182.36 | RSI=33.35 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:35:25,214 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=182.36 | RSI=33.35 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:35:25,227 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 15:40:25,228 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 15:40:26,086 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=183.34 | RSI=40.50 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:40:26,086 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=183.34 | RSI=40.50 | profit=+0.39 | progress=0.00 USD (0.0% of target)
+2025-10-22 15:40:26,100 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 15:45:26,100 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 15:45:27,031 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=182.57 | RSI=35.72 | progress=0.39 USD (3.9% of target)
+2025-10-22 15:45:27,031 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=182.57 | RSI=35.72 | profit=+0.00 | progress=0.39 USD (3.9% of target)
+2025-10-22 15:45:27,035 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 15:50:27,036 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 15:50:28,390 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=183.41 | RSI=42.39 | progress=0.39 USD (3.9% of target)
+2025-10-22 15:50:28,390 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=183.41 | RSI=42.39 | profit=+0.00 | progress=0.39 USD (3.9% of target)
+2025-10-22 15:50:28,403 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 15:55:28,404 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 15:55:29,245 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=183.57 | RSI=43.92 | progress=0.39 USD (3.9% of target)
+2025-10-22 15:55:29,245 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=183.57 | RSI=43.92 | profit=+0.00 | progress=0.39 USD (3.9% of target)
+2025-10-22 15:55:29,258 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 16:00:29,258 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 16:00:30,173 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=184.93 | RSI=52.47 | progress=0.39 USD (3.9% of target)
+2025-10-22 16:00:30,173 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=184.93 | RSI=52.47 | profit=+0.00 | progress=0.39 USD (3.9% of target)
+2025-10-22 16:00:30,186 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 16:05:30,187 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 16:05:31,069 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=185.03 | RSI=53.19 | progress=0.39 USD (3.9% of target)
+2025-10-22 16:05:31,069 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=185.03 | RSI=53.19 | profit=+0.00 | progress=0.39 USD (3.9% of target)
+2025-10-22 16:05:31,083 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 16:10:31,073 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 16:10:32,049 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=184.35 | RSI=48.83 | progress=0.39 USD (3.9% of target)
+2025-10-22 16:10:32,050 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=184.35 | RSI=48.83 | profit=+0.00 | progress=0.39 USD (3.9% of target)
+2025-10-22 16:10:32,054 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 16:15:32,005 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 16:15:32,901 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=183.63 | RSI=44.82 | progress=0.39 USD (3.9% of target)
+2025-10-22 16:15:32,902 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=183.63 | RSI=44.82 | profit=+0.00 | progress=0.39 USD (3.9% of target)
+2025-10-22 16:15:32,915 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 16:20:32,916 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 16:20:33,808 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=183.23 | RSI=42.72 | progress=0.39 USD (3.9% of target)
+2025-10-22 16:20:33,808 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=183.23 | RSI=42.72 | profit=+0.00 | progress=0.39 USD (3.9% of target)
+2025-10-22 16:20:33,823 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 16:25:33,823 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 16:25:34,647 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=182.97 | RSI=41.35 | progress=0.39 USD (3.9% of target)
+2025-10-22 16:25:34,648 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=182.97 | RSI=41.35 | profit=+0.00 | progress=0.39 USD (3.9% of target)
+2025-10-22 16:25:34,658 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 16:59:50,453 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 17:00:00,474 | ERROR | CryptoSignalAgent | Error processing SOL/USDT: binance GET https://api.binance.com/api/v3/klines?interval=5m&limit=150&symbol=SOLUSDT
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\http\client.py", line 1430, in getresponse
+    response.begin()
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\ssl.py", line 1251, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\ssl.py", line 1103, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.binance.com', port=443): Read timed out. (read timeout=10.0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 556, in fetch
+    response = self.session.request(
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\adapters.py", line 690, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.binance.com', port=443): Read timed out. (read timeout=10.0)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\main.py", line 73, in run_loop
+    self.process_symbol(symbol, interval)
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\main.py", line 45, in process_symbol
+    ohlcv = self.fetcher.fetch_ohlcv(symbol, timeframe=interval, limit=limit)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\data_fetcher.py", line 42, in fetch_ohlcv
+    raw: List[List[float]] = self.exchange.fetch_ohlcv(symbol, timeframe=timeframe, limit=limit)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\binance.py", line 4605, in fetch_ohlcv
+    response = self.publicGetKlines(self.extend(request, params))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\types.py", line 35, in unbound_method
+    return _self.request(self.path, self.api, self.method, params, config=self.config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\binance.py", line 11451, in request
+    response = self.fetch2(path, api, method, params, headers, body, config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 4718, in fetch2
+    raise e
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 4709, in fetch2
+    return self.fetch(request['url'], request['method'], request['headers'], request['body'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 588, in fetch
+    raise RequestTimeout(details) from e
+ccxt.base.errors.RequestTimeout: binance GET https://api.binance.com/api/v3/klines?interval=5m&limit=150&symbol=SOLUSDT
+2025-10-22 17:00:00,523 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 17:03:50,149 | INFO | CryptoSignalAgent | Shutdown requested by user
+2025-10-22 17:04:41,830 | INFO | data_fetcher | Initialised data fetcher for binance
+2025-10-22 17:04:41,830 | INFO | storage | SQLite storage ready at data\trades.db
+2025-10-22 17:04:41,830 | INFO | CryptoSignalAgent | Starting loop with 5m interval and 300 second cycle
+2025-10-22 17:04:41,830 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 17:04:46,536 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=183.79 | RSI=47.47 | progress=0.00 USD (0.0% of target)
+2025-10-22 17:04:46,536 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=183.79 | RSI=47.47 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 17:04:46,541 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 17:09:46,543 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 17:09:47,378 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=184.31 | RSI=51.67 | progress=0.00 USD (0.0% of target)
+2025-10-22 17:09:47,379 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=184.31 | RSI=51.67 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 17:09:47,392 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 17:14:47,438 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 17:14:48,324 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=183.69 | RSI=46.78 | progress=0.00 USD (0.0% of target)
+2025-10-22 17:14:48,324 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=183.69 | RSI=46.78 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 17:14:48,339 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 17:19:49,486 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 17:19:50,416 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=183.56 | RSI=45.82 | progress=0.00 USD (0.0% of target)
+2025-10-22 17:19:50,416 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=183.56 | RSI=45.82 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 17:19:50,428 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 17:24:50,430 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 17:24:51,381 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=183.15 | RSI=42.76 | progress=0.00 USD (0.0% of target)
+2025-10-22 17:24:51,381 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=183.15 | RSI=42.76 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 17:24:51,395 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 17:29:51,396 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 17:29:52,335 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=183.96 | RSI=49.89 | progress=0.00 USD (0.0% of target)
+2025-10-22 17:29:52,336 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=183.96 | RSI=49.89 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 17:29:52,342 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 17:34:52,342 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 17:34:53,275 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=183.95 | RSI=49.85 | progress=0.00 USD (0.0% of target)
+2025-10-22 17:34:53,275 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=183.95 | RSI=49.85 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 17:34:53,290 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-22 17:39:53,292 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-22 17:39:54,227 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=184.14 | RSI=51.34 | progress=0.00 USD (0.0% of target)
+2025-10-22 17:39:54,227 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=184.14 | RSI=51.34 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-22 17:39:54,242 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 14:13:50,355 | INFO | data_fetcher | Initialised data fetcher for binance
+2025-10-23 14:13:50,362 | INFO | storage | SQLite storage ready at data\trades.db
+2025-10-23 14:13:50,362 | INFO | CryptoSignalAgent | Starting loop with 5m interval and 300 second cycle
+2025-10-23 14:13:50,362 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 14:13:56,319 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=189.08 | RSI=56.06 | progress=0.00 USD (0.0% of target)
+2025-10-23 14:13:56,319 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=189.08 | RSI=56.06 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-23 14:13:56,323 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 14:18:56,326 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 14:18:57,292 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=189.10 | RSI=54.79 | progress=0.00 USD (0.0% of target)
+2025-10-23 14:18:57,292 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=189.10 | RSI=54.79 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-23 14:18:57,296 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 14:23:57,297 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 14:23:58,222 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=189.36 | RSI=57.51 | progress=0.00 USD (0.0% of target)
+2025-10-23 14:23:58,222 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=189.36 | RSI=57.51 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-23 14:23:58,228 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 14:28:58,230 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 14:28:59,126 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=190.13 | RSI=63.86 | progress=0.00 USD (0.0% of target)
+2025-10-23 14:28:59,127 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=190.13 | RSI=63.86 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-23 14:28:59,139 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 14:33:59,142 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 14:34:00,053 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=191.29 | RSI=70.96 | progress=0.00 USD (0.0% of target)
+2025-10-23 14:34:00,053 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=191.29 | RSI=70.96 | profit=+1.02 | progress=0.00 USD (0.0% of target)
+2025-10-23 14:34:00,065 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 14:39:00,066 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 14:39:11,139 | ERROR | CryptoSignalAgent | Error processing SOL/USDT: binance GET https://api.binance.com/api/v3/klines?interval=5m&limit=150&symbol=SOLUSDT
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\socket.py", line 978, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x00000289AB13BD10>: Failed to resolve 'api.binance.com' ([Errno 11001] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.binance.com', port=443): Max retries exceeded with url: /api/v3/klines?interval=5m&limit=150&symbol=SOLUSDT (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000289AB13BD10>: Failed to resolve 'api.binance.com' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 556, in fetch
+    response = self.session.request(
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\adapters.py", line 677, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='api.binance.com', port=443): Max retries exceeded with url: /api/v3/klines?interval=5m&limit=150&symbol=SOLUSDT (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000289AB13BD10>: Failed to resolve 'api.binance.com' ([Errno 11001] getaddrinfo failed)"))
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\main.py", line 73, in run_loop
+    self.process_symbol(symbol, interval)
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\main.py", line 45, in process_symbol
+    ohlcv = self.fetcher.fetch_ohlcv(symbol, timeframe=interval, limit=limit)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\data_fetcher.py", line 42, in fetch_ohlcv
+    raw: List[List[float]] = self.exchange.fetch_ohlcv(symbol, timeframe=timeframe, limit=limit)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\binance.py", line 4605, in fetch_ohlcv
+    response = self.publicGetKlines(self.extend(request, params))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\types.py", line 35, in unbound_method
+    return _self.request(self.path, self.api, self.method, params, config=self.config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\binance.py", line 11451, in request
+    response = self.fetch2(path, api, method, params, headers, body, config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 4718, in fetch2
+    raise e
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 4709, in fetch2
+    return self.fetch(request['url'], request['method'], request['headers'], request['body'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 611, in fetch
+    raise NetworkError(details) from e
+ccxt.base.errors.NetworkError: binance GET https://api.binance.com/api/v3/klines?interval=5m&limit=150&symbol=SOLUSDT
+2025-10-23 14:39:11,176 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 14:44:11,177 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 14:44:12,153 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=190.85 | RSI=61.32 | progress=1.02 USD (10.2% of target)
+2025-10-23 14:44:12,154 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=190.85 | RSI=61.32 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 14:44:12,157 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 14:49:12,159 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 14:49:13,187 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=191.01 | RSI=62.38 | progress=1.02 USD (10.2% of target)
+2025-10-23 14:49:13,187 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=191.01 | RSI=62.38 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 14:49:13,192 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 14:54:13,193 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 14:54:14,097 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=190.67 | RSI=58.87 | progress=1.02 USD (10.2% of target)
+2025-10-23 14:54:14,097 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=190.67 | RSI=58.87 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 14:54:14,103 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 14:59:14,104 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 14:59:14,989 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=190.30 | RSI=55.41 | progress=1.02 USD (10.2% of target)
+2025-10-23 14:59:14,989 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=190.30 | RSI=55.41 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 14:59:15,010 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 15:04:15,010 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 15:04:15,924 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=189.99 | RSI=52.60 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:04:15,924 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=189.99 | RSI=52.60 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:04:15,938 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 15:09:15,901 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 15:09:16,814 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=189.26 | RSI=46.61 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:09:16,815 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=189.26 | RSI=46.61 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:09:16,828 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 15:14:16,827 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 15:14:17,706 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=188.65 | RSI=42.45 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:14:17,706 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=188.65 | RSI=42.45 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:14:17,711 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 15:19:17,711 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 15:19:18,704 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=188.45 | RSI=41.35 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:19:18,704 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=188.45 | RSI=41.35 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:19:18,710 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 15:24:18,712 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 15:24:19,655 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=189.34 | RSI=49.02 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:24:19,655 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=189.34 | RSI=49.02 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:24:19,671 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 15:29:19,671 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 15:29:20,580 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=189.41 | RSI=49.46 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:29:20,580 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=189.41 | RSI=49.46 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:29:20,593 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 15:34:20,594 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 15:34:21,525 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=190.36 | RSI=55.64 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:34:21,526 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=190.36 | RSI=55.64 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:34:21,540 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 15:39:21,541 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 15:39:22,455 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=190.71 | RSI=57.91 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:39:22,456 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=190.71 | RSI=57.91 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:39:22,461 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 15:44:22,461 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 15:44:23,363 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=190.25 | RSI=54.41 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:44:23,364 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=190.25 | RSI=54.41 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:44:23,378 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 15:49:23,378 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 15:49:24,295 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=190.29 | RSI=54.51 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:49:24,295 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=190.29 | RSI=54.51 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:49:24,309 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 15:54:24,310 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 15:54:25,269 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=189.65 | RSI=49.73 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:54:25,269 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=189.65 | RSI=49.73 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:54:25,282 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 15:59:25,286 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 15:59:26,205 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=189.75 | RSI=50.44 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:59:26,206 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=189.75 | RSI=50.44 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 15:59:26,210 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 16:04:26,836 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 16:04:27,764 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=189.77 | RSI=50.59 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:04:27,764 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=189.77 | RSI=50.59 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:04:27,776 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 16:09:27,781 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 16:09:28,912 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=190.67 | RSI=57.29 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:09:28,912 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=190.67 | RSI=57.29 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:09:28,923 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 16:14:28,927 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 16:14:29,806 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=190.69 | RSI=56.53 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:14:29,806 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=190.69 | RSI=56.53 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:14:29,819 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 16:19:29,823 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 16:19:30,794 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=190.39 | RSI=53.92 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:19:30,795 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=190.39 | RSI=53.92 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:19:30,811 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 16:24:30,815 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 16:24:31,745 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=190.60 | RSI=55.45 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:24:31,745 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=190.60 | RSI=55.45 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:24:31,750 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 16:29:31,754 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 16:29:32,642 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=190.81 | RSI=57.01 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:29:32,642 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=190.81 | RSI=57.01 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:29:32,657 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 16:34:32,660 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 16:34:33,633 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=191.78 | RSI=63.25 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:34:33,634 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=191.78 | RSI=63.25 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:34:33,648 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 16:39:33,651 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 16:39:34,725 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=191.23 | RSI=58.91 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:39:34,726 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=191.23 | RSI=58.91 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:39:34,738 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 16:44:34,742 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 16:44:35,649 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=191.29 | RSI=59.45 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:44:35,649 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=191.29 | RSI=59.45 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:44:35,663 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 16:49:35,667 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 16:49:36,674 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=191.64 | RSI=61.58 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:49:36,676 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=191.64 | RSI=61.58 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:49:36,680 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 16:54:36,684 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 16:54:37,562 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=191.39 | RSI=58.48 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:54:37,563 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=191.39 | RSI=58.48 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:54:37,576 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 16:59:37,576 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 16:59:38,554 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=190.98 | RSI=54.44 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:59:38,554 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=190.98 | RSI=54.44 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 16:59:38,566 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 17:04:38,495 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 17:04:39,401 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=191.24 | RSI=56.58 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:04:39,401 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=191.24 | RSI=56.58 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:04:39,412 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 17:09:39,422 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 17:09:40,282 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=190.64 | RSI=50.72 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:09:40,282 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=190.64 | RSI=50.72 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:09:40,286 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 17:14:40,289 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 17:14:41,280 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=190.79 | RSI=52.13 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:14:41,281 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=190.79 | RSI=52.13 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:14:41,295 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 17:19:41,298 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 17:19:42,226 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=190.91 | RSI=53.14 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:19:42,227 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=190.91 | RSI=53.14 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:19:42,238 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 17:24:42,242 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 17:24:43,177 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=191.13 | RSI=54.73 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:24:43,178 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=191.13 | RSI=54.73 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:24:43,191 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 17:29:43,195 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 17:29:44,077 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=190.99 | RSI=53.59 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:29:44,077 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=190.99 | RSI=53.59 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:29:44,091 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 17:34:44,094 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 17:34:44,962 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=191.10 | RSI=54.75 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:34:44,962 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=191.10 | RSI=54.75 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:34:44,966 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 17:39:44,970 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 17:39:45,854 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=191.10 | RSI=54.68 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:39:45,854 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=191.10 | RSI=54.68 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:39:45,867 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 17:44:45,871 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 17:44:47,189 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=191.30 | RSI=56.73 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:44:47,189 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=191.30 | RSI=56.73 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:44:47,203 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 17:49:47,207 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-23 17:49:48,126 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=191.42 | RSI=58.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:49:48,127 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=191.42 | RSI=58.00 | profit=+0.00 | progress=1.02 USD (10.2% of target)
+2025-10-23 17:49:48,130 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-23 17:54:14,006 | INFO | CryptoSignalAgent | Shutdown requested by user
+2025-10-24 09:42:31,193 | INFO | data_fetcher | Initialised data fetcher for binance
+2025-10-24 09:42:31,212 | INFO | storage | SQLite storage ready at data\trades.db
+2025-10-24 09:42:31,212 | INFO | CryptoSignalAgent | Starting loop with 5m interval and 300 second cycle
+2025-10-24 09:42:31,212 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 09:42:37,455 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=193.08 | RSI=57.37 | progress=0.00 USD (0.0% of target)
+2025-10-24 09:42:37,456 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=193.08 | RSI=57.37 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 09:42:37,462 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 09:47:37,463 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 09:47:38,209 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=193.22 | RSI=58.27 | progress=0.00 USD (0.0% of target)
+2025-10-24 09:47:38,209 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=193.22 | RSI=58.27 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 09:47:38,221 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 09:52:38,222 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 09:52:39,222 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=193.08 | RSI=55.69 | progress=0.00 USD (0.0% of target)
+2025-10-24 09:52:39,224 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=193.08 | RSI=55.69 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 09:52:39,239 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 09:57:39,241 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 09:57:40,127 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=193.00 | RSI=54.31 | progress=0.00 USD (0.0% of target)
+2025-10-24 09:57:40,127 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=193.00 | RSI=54.31 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 09:57:40,144 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 10:02:40,145 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 10:02:41,073 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=192.88 | RSI=52.02 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:02:41,074 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=192.88 | RSI=52.02 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:02:41,081 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 10:07:41,082 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 10:07:42,114 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=193.14 | RSI=56.27 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:07:42,114 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=193.14 | RSI=56.27 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:07:42,123 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 10:12:42,124 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 10:12:43,050 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=193.28 | RSI=58.72 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:12:43,051 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=193.28 | RSI=58.72 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:12:43,069 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 10:17:43,070 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 10:17:43,975 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=193.14 | RSI=55.75 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:17:43,976 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=193.14 | RSI=55.75 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:17:43,991 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 10:22:43,992 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 10:22:44,798 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=193.16 | RSI=56.13 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:22:44,798 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=193.16 | RSI=56.13 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:22:44,818 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 10:27:44,819 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 10:27:45,581 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=193.05 | RSI=53.71 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:27:45,581 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=193.05 | RSI=53.71 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:27:45,588 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 10:32:45,589 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 10:32:46,369 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=192.49 | RSI=43.08 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:32:46,370 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=192.49 | RSI=43.08 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:32:46,386 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 10:37:46,697 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 10:37:47,504 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=192.68 | RSI=46.48 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:37:47,505 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=192.68 | RSI=46.48 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:37:47,521 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 10:42:47,666 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 10:42:48,414 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=192.52 | RSI=43.38 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:42:48,415 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=192.52 | RSI=43.38 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:42:48,431 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 10:47:48,432 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 10:47:49,206 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=192.75 | RSI=48.17 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:47:49,207 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=192.75 | RSI=48.17 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:47:49,212 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 10:52:49,213 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 10:52:49,984 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=192.59 | RSI=44.69 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:52:49,984 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=192.59 | RSI=44.69 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:52:49,989 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 10:54:45,762 | INFO | data_fetcher | Initialised data fetcher for binance
+2025-10-24 10:54:45,764 | INFO | storage | SQLite storage ready at data\trades.db
+2025-10-24 10:54:45,765 | INFO | CryptoSignalAgent | Starting loop with 5m interval and 300 second cycle
+2025-10-24 10:54:45,765 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 10:54:50,497 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=192.30 | RSI=39.53 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:54:50,497 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=192.30 | RSI=39.53 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:54:50,511 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 10:57:49,990 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 10:57:50,754 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=192.03 | RSI=35.42 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:57:50,754 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=192.03 | RSI=35.42 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:57:50,759 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 10:59:50,512 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 10:59:51,271 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=192.11 | RSI=36.55 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:59:51,271 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=192.11 | RSI=36.55 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 10:59:51,284 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 11:02:50,759 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 11:02:51,522 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=191.95 | RSI=34.21 | progress=0.00 USD (0.0% of target)
+2025-10-24 11:02:51,522 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=191.95 | RSI=34.21 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 11:02:51,528 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 11:04:51,286 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 11:04:52,076 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=191.72 | RSI=31.33 | progress=0.00 USD (0.0% of target)
+2025-10-24 11:04:52,077 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=191.72 | RSI=31.33 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 11:04:52,091 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 11:07:51,530 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 11:07:52,292 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=191.68 | RSI=30.85 | progress=0.00 USD (0.0% of target)
+2025-10-24 11:07:52,292 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=191.68 | RSI=30.85 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 11:07:52,298 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 11:09:52,092 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 11:09:52,887 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=191.88 | RSI=35.52 | progress=0.00 USD (0.0% of target)
+2025-10-24 11:09:52,887 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=191.88 | RSI=35.52 | profit=+0.08 | progress=0.00 USD (0.0% of target)
+2025-10-24 11:09:52,895 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 14:42:01,196 | INFO | data_fetcher | Initialised data fetcher for binance
+2025-10-24 14:42:01,203 | INFO | storage | SQLite storage ready at data\trades.db
+2025-10-24 14:42:01,203 | INFO | CryptoSignalAgent | Starting loop with 5m interval and 300 second cycle
+2025-10-24 14:42:01,203 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 14:42:18,739 | ERROR | CryptoSignalAgent | Error processing SOL/USDT: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\http\client.py", line 1430, in getresponse
+    response.begin()
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\ssl.py", line 1251, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\ssl.py", line 1103, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=10.0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 556, in fetch
+    response = self.session.request(
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\adapters.py", line 690, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=10.0)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\main.py", line 73, in run_loop
+    self.process_symbol(symbol, interval)
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\main.py", line 45, in process_symbol
+    ohlcv = self.fetcher.fetch_ohlcv(symbol, timeframe=interval, limit=limit)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\data_fetcher.py", line 42, in fetch_ohlcv
+    raw: List[List[float]] = self.exchange.fetch_ohlcv(symbol, timeframe=timeframe, limit=limit)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\binance.py", line 4540, in fetch_ohlcv
+    self.load_markets()
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 1569, in load_markets
+    markets = self.fetch_markets(params)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\binance.py", line 3095, in fetch_markets
+    promisesRaw.append(self.fapiPublicGetExchangeInfo(params))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\types.py", line 35, in unbound_method
+    return _self.request(self.path, self.api, self.method, params, config=self.config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\binance.py", line 11451, in request
+    response = self.fetch2(path, api, method, params, headers, body, config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 4718, in fetch2
+    raise e
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 4709, in fetch2
+    return self.fetch(request['url'], request['method'], request['headers'], request['body'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 588, in fetch
+    raise RequestTimeout(details) from e
+ccxt.base.errors.RequestTimeout: binance GET https://fapi.binance.com/fapi/v1/exchangeInfo
+2025-10-24 14:42:18,775 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 14:47:18,776 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 14:47:24,832 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=192.31 | RSI=43.51 | progress=0.00 USD (0.0% of target)
+2025-10-24 14:47:24,834 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=192.31 | RSI=43.51 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 14:47:24,839 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 14:52:24,839 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 14:52:25,640 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=191.44 | RSI=33.86 | progress=0.00 USD (0.0% of target)
+2025-10-24 14:52:25,640 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=191.44 | RSI=33.86 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 14:52:25,788 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 14:57:25,789 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 14:57:27,002 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=192.06 | RSI=42.02 | progress=0.00 USD (0.0% of target)
+2025-10-24 14:57:27,002 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=192.06 | RSI=42.02 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 14:57:27,004 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 15:02:27,006 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 15:02:27,932 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=192.11 | RSI=43.28 | progress=0.00 USD (0.0% of target)
+2025-10-24 15:02:27,932 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=192.11 | RSI=43.28 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 15:02:27,935 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 15:07:27,937 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 15:07:28,839 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=191.64 | RSI=39.80 | progress=0.00 USD (0.0% of target)
+2025-10-24 15:07:28,839 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=191.64 | RSI=39.80 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 15:07:28,843 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 15:12:28,844 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 15:12:29,728 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=191.55 | RSI=39.39 | progress=0.00 USD (0.0% of target)
+2025-10-24 15:12:29,728 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=191.55 | RSI=39.39 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 15:12:29,734 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 15:17:29,735 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 15:17:30,612 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=191.59 | RSI=39.75 | progress=0.00 USD (0.0% of target)
+2025-10-24 15:17:30,612 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=191.59 | RSI=39.75 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 15:17:30,615 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 15:29:12,680 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 15:29:22,690 | ERROR | CryptoSignalAgent | Error processing SOL/USDT: binance GET https://api.binance.com/api/v3/klines?interval=5m&limit=150&symbol=SOLUSDT
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\http\client.py", line 1430, in getresponse
+    response.begin()
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\ssl.py", line 1251, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\ssl.py", line 1103, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.binance.com', port=443): Read timed out. (read timeout=10.0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 556, in fetch
+    response = self.session.request(
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\adapters.py", line 690, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.binance.com', port=443): Read timed out. (read timeout=10.0)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\main.py", line 73, in run_loop
+    self.process_symbol(symbol, interval)
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\main.py", line 45, in process_symbol
+    ohlcv = self.fetcher.fetch_ohlcv(symbol, timeframe=interval, limit=limit)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\data_fetcher.py", line 42, in fetch_ohlcv
+    raw: List[List[float]] = self.exchange.fetch_ohlcv(symbol, timeframe=timeframe, limit=limit)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\binance.py", line 4605, in fetch_ohlcv
+    response = self.publicGetKlines(self.extend(request, params))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\types.py", line 35, in unbound_method
+    return _self.request(self.path, self.api, self.method, params, config=self.config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\binance.py", line 11451, in request
+    response = self.fetch2(path, api, method, params, headers, body, config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 4718, in fetch2
+    raise e
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 4709, in fetch2
+    return self.fetch(request['url'], request['method'], request['headers'], request['body'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 588, in fetch
+    raise RequestTimeout(details) from e
+ccxt.base.errors.RequestTimeout: binance GET https://api.binance.com/api/v3/klines?interval=5m&limit=150&symbol=SOLUSDT
+2025-10-24 15:29:22,703 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 15:34:22,704 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 15:34:23,626 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=190.66 | RSI=35.13 | progress=0.00 USD (0.0% of target)
+2025-10-24 15:34:23,627 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=190.66 | RSI=35.13 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 15:34:23,630 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 15:39:23,631 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 15:39:24,479 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=190.37 | RSI=33.87 | progress=0.00 USD (0.0% of target)
+2025-10-24 15:39:24,480 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=190.37 | RSI=33.87 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-24 15:39:24,485 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 15:44:24,486 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 15:44:25,258 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=190.81 | RSI=38.13 | progress=0.00 USD (0.0% of target)
+2025-10-24 15:44:25,258 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=190.81 | RSI=38.13 | profit=-0.33 | progress=0.00 USD (0.0% of target)
+2025-10-24 15:44:25,263 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 15:49:25,264 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 15:49:26,001 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=190.63 | RSI=36.87 | progress=-0.33 USD (0.0% of target)
+2025-10-24 15:49:26,001 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=190.63 | RSI=36.87 | profit=+0.00 | progress=-0.33 USD (0.0% of target)
+2025-10-24 15:49:26,005 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 15:54:26,005 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 15:54:26,792 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=190.19 | RSI=33.68 | progress=-0.33 USD (0.0% of target)
+2025-10-24 15:54:26,792 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=190.19 | RSI=33.68 | profit=+0.00 | progress=-0.33 USD (0.0% of target)
+2025-10-24 15:54:26,796 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 15:59:26,798 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 15:59:27,551 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=190.26 | RSI=34.04 | progress=-0.33 USD (0.0% of target)
+2025-10-24 15:59:27,551 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=190.26 | RSI=34.04 | profit=+0.00 | progress=-0.33 USD (0.0% of target)
+2025-10-24 15:59:27,560 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 16:04:27,562 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 16:04:28,299 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=190.19 | RSI=33.61 | progress=-0.33 USD (0.0% of target)
+2025-10-24 16:04:28,300 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=190.19 | RSI=33.61 | profit=+0.00 | progress=-0.33 USD (0.0% of target)
+2025-10-24 16:04:28,313 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 16:09:28,313 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 16:09:29,061 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=190.06 | RSI=32.49 | progress=-0.33 USD (0.0% of target)
+2025-10-24 16:09:29,061 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=190.06 | RSI=32.49 | profit=+0.00 | progress=-0.33 USD (0.0% of target)
+2025-10-24 16:09:29,065 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 16:14:29,066 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 16:14:29,855 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=190.38 | RSI=37.32 | progress=-0.33 USD (0.0% of target)
+2025-10-24 16:14:29,856 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=190.38 | RSI=37.32 | profit=+0.10 | progress=-0.33 USD (0.0% of target)
+2025-10-24 16:14:29,859 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 16:46:06,500 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 16:46:16,514 | ERROR | CryptoSignalAgent | Error processing SOL/USDT: binance GET https://api.binance.com/api/v3/klines?interval=5m&limit=150&symbol=SOLUSDT
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\http\client.py", line 1430, in getresponse
+    response.begin()
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\ssl.py", line 1251, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\ssl.py", line 1103, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.binance.com', port=443): Read timed out. (read timeout=10.0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 556, in fetch
+    response = self.session.request(
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\adapters.py", line 690, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.binance.com', port=443): Read timed out. (read timeout=10.0)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\main.py", line 73, in run_loop
+    self.process_symbol(symbol, interval)
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\main.py", line 45, in process_symbol
+    ohlcv = self.fetcher.fetch_ohlcv(symbol, timeframe=interval, limit=limit)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\data_fetcher.py", line 42, in fetch_ohlcv
+    raw: List[List[float]] = self.exchange.fetch_ohlcv(symbol, timeframe=timeframe, limit=limit)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\binance.py", line 4605, in fetch_ohlcv
+    response = self.publicGetKlines(self.extend(request, params))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\types.py", line 35, in unbound_method
+    return _self.request(self.path, self.api, self.method, params, config=self.config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\binance.py", line 11451, in request
+    response = self.fetch2(path, api, method, params, headers, body, config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 4718, in fetch2
+    raise e
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 4709, in fetch2
+    return self.fetch(request['url'], request['method'], request['headers'], request['body'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 588, in fetch
+    raise RequestTimeout(details) from e
+ccxt.base.errors.RequestTimeout: binance GET https://api.binance.com/api/v3/klines?interval=5m&limit=150&symbol=SOLUSDT
+2025-10-24 16:46:16,526 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 16:51:16,526 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 16:51:17,426 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=189.65 | RSI=35.21 | progress=-0.23 USD (0.0% of target)
+2025-10-24 16:51:17,426 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=189.65 | RSI=35.21 | profit=+0.00 | progress=-0.23 USD (0.0% of target)
+2025-10-24 16:51:17,432 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 16:56:17,432 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 16:56:18,306 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=189.57 | RSI=33.68 | progress=-0.23 USD (0.0% of target)
+2025-10-24 16:56:18,306 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=189.57 | RSI=33.68 | profit=+0.00 | progress=-0.23 USD (0.0% of target)
+2025-10-24 16:56:18,310 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 17:01:18,311 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 17:01:19,188 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=189.54 | RSI=34.21 | progress=-0.23 USD (0.0% of target)
+2025-10-24 17:01:19,188 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=189.54 | RSI=34.21 | profit=+0.00 | progress=-0.23 USD (0.0% of target)
+2025-10-24 17:01:19,192 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 17:06:19,193 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 17:06:20,040 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=188.84 | RSI=26.52 | progress=-0.23 USD (0.0% of target)
+2025-10-24 17:06:20,040 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=188.84 | RSI=26.52 | profit=+0.00 | progress=-0.23 USD (0.0% of target)
+2025-10-24 17:06:20,052 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 17:11:20,053 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 17:11:20,935 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=189.56 | RSI=36.05 | progress=-0.23 USD (0.0% of target)
+2025-10-24 17:11:20,935 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=189.56 | RSI=36.05 | profit=+0.00 | progress=-0.23 USD (0.0% of target)
+2025-10-24 17:11:20,938 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 17:16:20,940 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 17:16:21,810 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=190.03 | RSI=45.68 | progress=-0.23 USD (0.0% of target)
+2025-10-24 17:16:21,810 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=190.03 | RSI=45.68 | profit=+0.00 | progress=-0.23 USD (0.0% of target)
+2025-10-24 17:16:21,814 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 17:21:21,815 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 17:21:22,699 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=190.17 | RSI=47.89 | progress=-0.23 USD (0.0% of target)
+2025-10-24 17:21:22,699 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=190.17 | RSI=47.89 | profit=+0.00 | progress=-0.23 USD (0.0% of target)
+2025-10-24 17:21:22,703 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 17:26:24,618 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 17:26:25,548 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=189.91 | RSI=44.76 | progress=-0.23 USD (0.0% of target)
+2025-10-24 17:26:25,548 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=189.91 | RSI=44.76 | profit=+0.00 | progress=-0.23 USD (0.0% of target)
+2025-10-24 17:26:25,553 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 17:31:25,740 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-24 17:31:26,635 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=189.95 | RSI=45.68 | progress=-0.23 USD (0.0% of target)
+2025-10-24 17:31:26,635 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=189.95 | RSI=45.68 | profit=+0.00 | progress=-0.23 USD (0.0% of target)
+2025-10-24 17:31:26,638 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-24 17:32:47,801 | INFO | CryptoSignalAgent | Shutdown requested by user
+2025-10-27 11:12:01,108 | INFO | data_fetcher | Initialised data fetcher for binance
+2025-10-27 11:12:01,114 | INFO | storage | SQLite storage ready at data\trades.db
+2025-10-27 11:12:01,114 | INFO | CryptoSignalAgent | Starting loop with 5m interval and 300 second cycle
+2025-10-27 11:12:01,115 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 11:12:06,040 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.19 | RSI=45.82 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:12:06,041 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.19 | RSI=45.82 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:12:06,046 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 11:17:06,002 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 11:17:06,767 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.33 | RSI=47.38 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:17:06,767 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.33 | RSI=47.38 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:17:06,778 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 11:22:06,761 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 11:22:07,593 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.54 | RSI=49.74 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:22:07,594 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.54 | RSI=49.74 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:22:07,605 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 11:27:07,606 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 11:27:08,361 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.41 | RSI=48.36 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:27:08,361 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.41 | RSI=48.36 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:27:08,364 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 11:32:08,365 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 11:32:09,142 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.19 | RSI=45.92 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:32:09,142 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.19 | RSI=45.92 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:32:09,149 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 11:37:09,150 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 11:37:09,925 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.08 | RSI=44.76 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:37:09,925 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.08 | RSI=44.76 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:37:09,938 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 11:42:09,939 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 11:42:10,716 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.29 | RSI=47.71 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:42:10,716 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.29 | RSI=47.71 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:42:10,719 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 11:47:10,720 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 11:47:11,468 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.10 | RSI=45.08 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:47:11,469 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.10 | RSI=45.08 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:47:11,480 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 11:52:11,481 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 11:52:12,255 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.56 | RSI=51.54 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:52:12,256 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.56 | RSI=51.54 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:52:12,268 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 11:57:12,269 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 11:57:13,068 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.39 | RSI=49.16 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:57:13,069 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.39 | RSI=49.16 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 11:57:13,074 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 12:02:13,075 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 12:02:13,836 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.64 | RSI=52.82 | progress=0.00 USD (0.0% of target)
+2025-10-27 12:02:13,836 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.64 | RSI=52.82 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 12:02:13,848 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 12:07:13,850 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 12:07:14,651 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.49 | RSI=50.20 | progress=0.00 USD (0.0% of target)
+2025-10-27 12:07:14,651 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.49 | RSI=50.20 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 12:07:14,662 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 12:12:14,663 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 12:12:15,460 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.49 | RSI=50.31 | progress=0.00 USD (0.0% of target)
+2025-10-27 12:12:15,461 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.49 | RSI=50.31 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 12:12:15,464 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 12:17:15,421 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 12:17:16,185 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.26 | RSI=47.10 | progress=0.00 USD (0.0% of target)
+2025-10-27 12:17:16,186 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.26 | RSI=47.10 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 12:17:16,197 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 12:22:16,183 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 12:22:16,930 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=199.37 | RSI=37.30 | progress=0.00 USD (0.0% of target)
+2025-10-27 12:22:16,930 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=199.37 | RSI=37.30 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 12:22:16,941 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 12:27:16,942 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 12:27:17,760 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=199.36 | RSI=37.80 | progress=0.00 USD (0.0% of target)
+2025-10-27 12:27:17,760 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=199.36 | RSI=37.80 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 12:27:17,764 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 12:32:17,765 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 12:32:18,934 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=199.39 | RSI=38.38 | progress=0.00 USD (0.0% of target)
+2025-10-27 12:32:18,934 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=199.39 | RSI=38.38 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 12:32:18,951 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 13:46:46,591 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 13:46:56,607 | ERROR | CryptoSignalAgent | Error processing SOL/USDT: binance GET https://api.binance.com/api/v3/klines?interval=5m&limit=150&symbol=SOLUSDT
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\http\client.py", line 1430, in getresponse
+    response.begin()
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\ssl.py", line 1251, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\amelki\AppData\Local\miniconda3\Lib\ssl.py", line 1103, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.binance.com', port=443): Read timed out. (read timeout=10.0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 556, in fetch
+    response = self.session.request(
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\adapters.py", line 690, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.binance.com', port=443): Read timed out. (read timeout=10.0)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\main.py", line 73, in run_loop
+    self.process_symbol(symbol, interval)
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\main.py", line 45, in process_symbol
+    ohlcv = self.fetcher.fetch_ohlcv(symbol, timeframe=interval, limit=limit)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\data_fetcher.py", line 42, in fetch_ohlcv
+    raw: List[List[float]] = self.exchange.fetch_ohlcv(symbol, timeframe=timeframe, limit=limit)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\binance.py", line 4605, in fetch_ohlcv
+    response = self.publicGetKlines(self.extend(request, params))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\types.py", line 35, in unbound_method
+    return _self.request(self.path, self.api, self.method, params, config=self.config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\binance.py", line 11451, in request
+    response = self.fetch2(path, api, method, params, headers, body, config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 4718, in fetch2
+    raise e
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 4709, in fetch2
+    return self.fetch(request['url'], request['method'], request['headers'], request['body'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 588, in fetch
+    raise RequestTimeout(details) from e
+ccxt.base.errors.RequestTimeout: binance GET https://api.binance.com/api/v3/klines?interval=5m&limit=150&symbol=SOLUSDT
+2025-10-27 13:46:56,806 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 13:51:57,226 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 13:51:58,545 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=199.59 | RSI=45.44 | progress=0.00 USD (0.0% of target)
+2025-10-27 13:51:58,546 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=199.59 | RSI=45.44 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 13:51:58,563 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 14:04:48,068 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 14:04:49,450 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.05 | RSI=53.31 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:04:49,450 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.05 | RSI=53.31 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:04:49,466 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 14:09:49,467 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 14:09:50,777 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.06 | RSI=53.55 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:09:50,777 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.06 | RSI=53.55 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:09:50,792 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 14:14:50,794 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 14:14:52,169 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.04 | RSI=53.18 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:14:52,169 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.04 | RSI=53.18 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:14:52,178 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 14:19:52,180 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 14:19:53,536 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.17 | RSI=55.16 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:19:53,537 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.17 | RSI=55.16 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:19:53,545 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 14:24:53,546 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 14:24:55,063 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.08 | RSI=53.31 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:24:55,064 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.08 | RSI=53.31 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:24:55,079 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 14:29:55,081 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 14:29:55,906 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.17 | RSI=54.92 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:29:55,907 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.17 | RSI=54.92 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:29:55,919 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 14:34:55,920 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 14:34:57,087 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=199.70 | RSI=46.04 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:34:57,087 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=199.70 | RSI=46.04 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:34:57,099 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 14:39:57,100 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 14:39:58,041 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=199.07 | RSI=37.18 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:39:58,041 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=199.07 | RSI=37.18 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:39:58,056 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 14:44:58,058 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 14:44:58,984 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=199.19 | RSI=39.72 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:44:58,984 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=199.19 | RSI=39.72 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:44:58,997 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 14:49:59,002 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 14:49:59,859 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=199.24 | RSI=40.71 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:49:59,859 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=199.24 | RSI=40.71 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:49:59,863 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 14:54:59,880 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 14:55:00,866 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.32 | RSI=57.12 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:55:00,866 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.32 | RSI=57.12 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 14:55:00,871 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 15:00:00,872 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 15:00:02,252 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=200.39 | RSI=57.37 | progress=0.00 USD (0.0% of target)
+2025-10-27 15:00:02,253 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=200.39 | RSI=57.37 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 15:00:02,266 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 15:02:28,572 | INFO | CryptoSignalAgent | Shutdown requested by user
+2025-10-27 17:26:46,008 | INFO | data_fetcher | Initialised data fetcher for binance
+2025-10-27 17:26:46,015 | INFO | storage | SQLite storage ready at data\trades.db
+2025-10-27 17:26:46,015 | INFO | CryptoSignalAgent | Starting loop with 5m interval and 300 second cycle
+2025-10-27 17:26:46,015 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 17:26:51,752 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=201.08 | RSI=62.55 | progress=0.00 USD (0.0% of target)
+2025-10-27 17:26:51,752 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=201.08 | RSI=62.55 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 17:26:51,757 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 17:31:51,758 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 17:31:52,740 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=buy | price=201.02 | RSI=60.16 | progress=0.00 USD (0.0% of target)
+2025-10-27 17:31:52,740 | INFO | notifier | Signal => SOL/USDT | action=BUY | price=201.02 | RSI=60.16 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-27 17:31:52,751 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 17:36:52,753 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 17:36:53,741 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=201.59 | RSI=67.72 | progress=0.00 USD (0.0% of target)
+2025-10-27 17:36:53,742 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=201.59 | RSI=67.72 | profit=+0.25 | progress=0.00 USD (0.0% of target)
+2025-10-27 17:36:53,756 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-27 17:41:53,756 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-27 17:41:54,759 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=202.83 | RSI=76.49 | progress=0.25 USD (2.5% of target)
+2025-10-27 17:41:54,759 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=202.83 | RSI=76.49 | profit=+0.00 | progress=0.25 USD (2.5% of target)
+2025-10-27 17:41:54,772 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-28 09:22:41,630 | INFO | CryptoSignalAgent | Shutdown requested by user
+2025-10-29 11:27:28,905 | INFO | data_fetcher | Initialised data fetcher for binance
+2025-10-29 11:27:28,913 | INFO | storage | SQLite storage ready at data\trades.db
+2025-10-29 11:27:28,913 | INFO | CryptoSignalAgent | Starting loop with 5m interval and 300 second cycle
+2025-10-29 11:27:28,914 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-29 11:27:33,912 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=196.76 | RSI=74.18 | progress=0.00 USD (0.0% of target)
+2025-10-29 11:27:33,912 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=196.76 | RSI=74.18 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-29 11:27:33,917 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-29 11:32:33,918 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-29 11:32:34,922 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=hold | price=195.89 | RSI=64.61 | progress=0.00 USD (0.0% of target)
+2025-10-29 11:32:34,922 | INFO | notifier | Signal => SOL/USDT | action=HOLD | price=195.89 | RSI=64.61 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-29 11:32:34,926 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-29 11:37:34,928 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-29 11:37:36,266 | INFO | CryptoSignalAgent | Decision => SOL/USDT | action=sell | price=197.03 | RSI=76.09 | progress=0.00 USD (0.0% of target)
+2025-10-29 11:37:36,266 | INFO | notifier | Signal => SOL/USDT | action=SELL | price=197.03 | RSI=76.09 | profit=+0.00 | progress=0.00 USD (0.0% of target)
+2025-10-29 11:37:36,278 | INFO | CryptoSignalAgent | Sleeping for 300 seconds
+2025-10-29 11:42:36,280 | INFO | CryptoSignalAgent | Processing SOL/USDT (5m)
+2025-10-29 11:42:46,393 | ERROR | CryptoSignalAgent | Error processing SOL/USDT: binance GET https://api.binance.com/api/v3/klines?interval=5m&limit=150&symbol=SOLUSDT
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connection.py", line 207, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<urllib3.connection.HTTPSConnection object at 0x0000024BE4463F50>, 'Connection to api.binance.com timed out. (connect timeout=10.0)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.binance.com', port=443): Max retries exceeded with url: /api/v3/klines?interval=5m&limit=150&symbol=SOLUSDT (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000024BE4463F50>, 'Connection to api.binance.com timed out. (connect timeout=10.0)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 556, in fetch
+    response = self.session.request(
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\requests\adapters.py", line 665, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='api.binance.com', port=443): Max retries exceeded with url: /api/v3/klines?interval=5m&limit=150&symbol=SOLUSDT (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000024BE4463F50>, 'Connection to api.binance.com timed out. (connect timeout=10.0)'))
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\main.py", line 73, in run_loop
+    self.process_symbol(symbol, interval)
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\main.py", line 45, in process_symbol
+    ohlcv = self.fetcher.fetch_ohlcv(symbol, timeframe=interval, limit=limit)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\CryptoSignalAgent\data_fetcher.py", line 42, in fetch_ohlcv
+    raw: List[List[float]] = self.exchange.fetch_ohlcv(symbol, timeframe=timeframe, limit=limit)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\binance.py", line 4605, in fetch_ohlcv
+    response = self.publicGetKlines(self.extend(request, params))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\types.py", line 35, in unbound_method
+    return _self.request(self.path, self.api, self.method, params, config=self.config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\binance.py", line 11451, in request
+    response = self.fetch2(path, api, method, params, headers, body, config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 4718, in fetch2
+    raise e
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 4709, in fetch2
+    return self.fetch(request['url'], request['method'], request['headers'], request['body'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Ai\LLM_quiz_responder\venv\Lib\site-packages\ccxt\base\exchange.py", line 588, in fetch
+    raise RequestTimeout(details) from e
+ccxt.base.errors.RequestTimeout: binance GET https://api.binance.com/api/v3/klines?interval=5m&limit=150&symbol=SOLUSDT
+2025-10-29 11:42:46,428 | INFO | CryptoSignalAgent | Sleeping for 300 seconds

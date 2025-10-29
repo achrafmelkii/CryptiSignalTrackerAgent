@@ -1,0 +1,18 @@
+{
+  "target_daily_profit": 10.0,
+  "trading_pairs": ["SOL/USDT"],
+  "time_interval": "5m",
+  "loop_interval_seconds": 300,
+  "exchange": "binance",
+  "notification": {
+    "type": "console"
+  },
+  "trade_settings": {
+    "base_order_size_usd": 100,
+    "max_open_positions": 1
+  },
+  "storage": {
+    "enabled": true,
+    "db_path": "data/trades.db"
+  }
+}
